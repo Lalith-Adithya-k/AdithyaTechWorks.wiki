@@ -1,12 +1,12 @@
 # FrameMaker for Beginners: Essential tools & Techniques
-In this topic, you will learn how to get started with Adobe FrameMaker. Here are the features this guide is going to cover:
-- [Part 1: Introduction](#1.introduction)
+In this guide, you'll discover how to get started with Adobe FrameMaker. The following topics will be covered:
+- [Part 1: Concepts](#1.concepts)
   - [What is Adobe FrameMaker?](#11-what-is-adobe-framemaker)
   - [Key Features of FrameMaker](#12-key-features-of-framemaker)
 - [Part 2: Prerequisites](#part-2-prerequisites)
 - [Part 3: Tasks](#tasks)
   - [3.1 How to create a new document?](#31-how-to-create-a-new-document)
-## Part 1: CONCEPTS
+## Part 1: Concepts
 ### 1.1 What is Adobe FrameMaker?
  Adobe FrameMaker is a desktop publishing and word processing software designed for creating and managing complex, long-form documents. It is particularly well-suited for technical documentation, such as manuals, user guides, and structured content like XML and DITA.
 
@@ -31,5 +31,7 @@ In this topic, you will learn how to get started with Adobe FrameMaker. Here are
 ![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201a.png)
 #### Step 2: Use templates for predefined layouts and styles.
 - **Note:** Templates can save your time if your documents are in standard format.
+
+![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201b.png)
 
 
