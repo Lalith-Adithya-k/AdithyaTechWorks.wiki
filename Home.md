@@ -24,14 +24,18 @@ In this guide, you'll discover how to get started with Adobe FrameMaker. The fol
 ## Part 3: Tasks
 ###  3.1 How to create a new document?
 #### Step 1: In the Home Window, Select:
-* File (A)
-* New (B)
-* Document (C)
+* `File` (A)
+* `New` (B)
+* `Document` (C)
 
 ![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201a.png)
 #### Step 2: Use templates for predefined layouts and styles.
 - **Note:** Templates can save your time if your documents are in standard format.
 
 ![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201b.png)
+
+#### Step 3: Select `Explore standard templates` or `Explore structured templates`  to view available standard and structured samples.
+
+### 3.2 How to open a existing document?
 
 
