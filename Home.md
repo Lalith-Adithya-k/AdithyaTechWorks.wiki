@@ -39,6 +39,13 @@ In this guide, you'll discover how to get started with Adobe FrameMaker. The fol
 
 ![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201c.png)
 
+ Step 4: Select the required template from the list.
+- **Note:** Sample of the templates can be previewed.
+ 
+ Step 5: Select `create` (A).
+
+![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201c.png)
+
 ### 3.2 How to open a existing document?
 
 
