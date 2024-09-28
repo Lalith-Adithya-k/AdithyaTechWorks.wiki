@@ -1,6 +1,6 @@
 # How to Install Microsoft Office
 
-Installing Microsoft Office is essential for anyone looking to enhance productivity and create professional documents, spreadsheets, and presentations. This guide will cover everything you need to know, from purchasing the right version to installing and activating the software on your computer. Whether you’re a first-time user or upgrading to a new version, this document will provide you with clear steps and helpful tips to ensure a smooth installation process.
+This guide will walk you through the process of purchasing, downloading, and installing Microsoft Office or Microsoft 365 on your computer.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -20,7 +20,8 @@ Installing Microsoft Office is essential for anyone looking to enhance productiv
 ---
 
 ## Introduction
-This guide will walk you through the process of purchasing, downloading, and installing Microsoft Office or Microsoft 365 on your computer. Follow these steps for a smooth and hassle-free experience.
+  
+Installing Microsoft Office is essential for anyone looking to enhance productivity and create professional documents, spreadsheets, and presentations. This guide will cover everything you need to know, from purchasing the right version to installing and activating the software on your computer. Whether you’re a first-time user or upgrading to a new version, this document will provide you with clear steps and helpful tips to ensure a smooth installation process.
 
 ---
 
@@ -60,7 +61,6 @@ Before beginning, ensure that you meet the following requirements:
 <details>
 <summary><strong>Microsoft 365 Business Plans</strong></summary>
 
-### Navigation
 1. Navigate to [Microsoft 365 Business Plans](https://www.microsoft.com/en-in/microsoft-365/business/compare-all-microsoft-365-business-products?icid=MSCOM_QL_M365&culture=en-in&country=in) to view and select the necessary package.
 
    - **Microsoft 365 Business Basic**: $6.00 per user/month.
