@@ -36,9 +36,22 @@ Before beginning, ensure that you meet the following requirements:
 
 ## Signing into Your Microsoft Account
 1. Open your web browser and go to [https://www.office.com](https://www.office.com).
-2. Click **Sign in** in the top-right corner.
-3. Enter your Microsoft account email address and password.
-4. If you don’t have a Microsoft account, click **Create one** and follow the on-screen instructions.
+2. Click `Sign in` (A) in the Microsoft home page.
+
+![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Sign%20in.png)
+
+3. Enter your Microsoft account email address and click `next` (A).
+
+![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/email.png)
+
+4. Enter your Microsoft account password and click `Sign in` (A).
+
+![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Password.png)
+
+4. If you don’t have a Microsoft account, click `Create one` (A) and perform the on-screen instructions.
+
+![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/create%20accnt.png)
+
 5. After signing in, you will be redirected to your account’s homepage.
 
 ---
@@ -53,8 +66,11 @@ Before beginning, ensure that you meet the following requirements:
    
    - **Microsoft 365 Family**: $99.99/year (for up to 6 people).
    - **Microsoft 365 Personal**: $69.99/year (for one person).
-2. Choose **Buy Now** for the selected option.
-3. Complete the purchase by providing your payment information and any other required details.
+
+![Image 5](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/home%20package%20.png)
+
+2. Choose `Buy Now` for the selected option.
+3. Complete the purchase by providing your payment information.
 4. Once purchased, you will receive a confirmation email.
 
 </details>
@@ -67,8 +83,11 @@ Before beginning, ensure that you meet the following requirements:
    - **Microsoft 365 Business Standard**: $12.50 per user/month.
    - **Microsoft 365 Business Premium**: $22.00 per user/month.
    - **Microsoft 365 Apps for Business**: $8.25 per user/month.
-2. Choose **Buy Now** for the selected option.
-3. Complete the purchase by providing your payment information and any other required details.
+
+![Image 6](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/Business%20package.png)
+
+2. Choose `Buy Now` for the selected option.
+3. Complete the purchase by providing your payment information.
 4. Once purchased, you will receive a confirmation email.    
 
 </details>
@@ -77,62 +96,72 @@ Before beginning, ensure that you meet the following requirements:
 
 ## Downloading Office Installation Files
 1. After completing your purchase, you will be redirected to your Microsoft account dashboard.
-2. On the homepage, locate and click the **Install Office** button.
-3. Select **Office 365 apps** (for Microsoft 365) or the relevant version (for Office Home & Student 2021).
-4. The installation file will start downloading automatically.
-5. Wait for the download to finish.
+2. On the homepage, locate and click the `Install apps` (A) button.
+
+![Image 7 ](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/install%20apps.png)
+
+3. Select the necessary version from the drop down.
+
+![Image 8](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/choose%20version.png)
+
+4. Click `Install` (A).
+
+![Image 9](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/wizard%20next.png)
+
+5. The installation file will start downloading automatically.
+6. Wait for the download to finish.
    - **Note:** The file will be saved in your **Downloads** folder.
----
 
-## Select Your Operating System
-
-<details>
-<summary><strong>For Windows</strong></summary>
-
-### Running the Installer
-1. Navigate to your **Downloads** folder and locate the installer file (e.g., `Setup.exe`).
-2. Double-click the file to launch the installer.
-3. If prompted by User Account Control, click **Yes** to allow the installer to run.
-
-</details>
-
-
-<details>
-<summary><strong>For macOS</strong></summary>
-
-### Running the Installer
-1. Open your **Downloads** folder and find the installer file (e.g., `MicrosoftOfficeInstaller.pkg`).
-2. Double-click the file to start the installation.
-3. Follow the on-screen instructions to continue with the installation.
-
-</details>
+![Image 10](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Downloads%20setup.png)
 
 ---
 
-## Completing the Installation
-1. The installation will begin automatically and may take a few minutes.
-2. Follow any additional on-screen prompts to finalize the installation.
-3. Once the process is complete, click **Close** or **Finish**.
+## Install Setup
+1. Navigate to your **Downloads** folder and locate the `Setup.exe` (A).
+
+![Image 11](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/setup%20icon.png)
+
+2. If prompted by User Account Control, click `Yes` to allow the installer to run.
+
+![Image 12](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/Yes.png)
+
+3. The installation will begin automatically and may take a few minutes.
+
+![Image 12](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/wait.png)
+
+4. Once the process is complete, click `Close` (A).
+
+![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/installation.png)
 
 ---
 ## Activating Microsoft Office
 1. After installation, open any Microsoft Office application (e.g., Word, Excel, PowerPoint).
 2. You will be prompted to sign in with your Microsoft account.
+
+![Image 14](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/activate.png)
+
 3. Use the same Microsoft account associated with your purchase.
-4. If required, enter your product key to complete activation.
 ---
 ## Verifying Installation
 1. Open a Microsoft Office application (e.g., Word).
-2. Go to **File** > **Account** or **Help**.
-3. Check under **Product Information** to confirm that Office is activated.
+2. Go to `File` (A).
 
+![Image 15](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/file%20verification.png)
+
+3. Click `Account` (A).
+
+![Image 16](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/account%20verification.png)
+
+
+3. Check under `Product Information` to confirm that Office is activated.
+
+![Image 17](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Untitled%20design.png)
 
 ---
 
 ## Troubleshooting Common Issues
 - **Unable to download the installer**: Check your internet connection and ensure you are signed in to the correct Microsoft account.
 - **Installation file not opening**: Verify that your system settings allow installations from external sources, or temporarily disable your antivirus software.
-- **Product key issues**: Double-check that the product key matches the one sent to you via email. You can also verify it in your Microsoft account.
 
 ---
 
