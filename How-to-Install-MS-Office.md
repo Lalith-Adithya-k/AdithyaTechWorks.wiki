@@ -38,19 +38,19 @@ Before beginning, ensure that you meet the following requirements:
 
 ![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Sign%20in.png)
 
-3. Enter your Microsoft account email address and click `next` (A).
+3. Enter your Microsoft account email address and click `Next` (A).
 
 ![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/email.png)
 
 4. Enter your Microsoft account password and click `Sign in` (A).
 
-![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Password.png)
+![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20171755.png)
 
-4. If you don’t have a Microsoft account, click `Create one` (A) and perform the on-screen instructions.
+5. If you don’t have a Microsoft account, click `Create one!` (A) and perform the on-screen instructions.
 
 ![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/create%20accnt.png)
 
-5. After signing in, you will be redirected to your account’s homepage.
+6. After signing in, you will be redirected to your account’s homepage.
 
 ---
 
