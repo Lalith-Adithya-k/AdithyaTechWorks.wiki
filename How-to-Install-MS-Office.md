@@ -50,7 +50,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/create%20accnt.png)
 
-6. After signing in, you will be redirected to your account’s homepage.
+- **Note:** After signing in, you will be redirected to your account’s homepage. 
 
 ---
 
@@ -67,9 +67,10 @@ Before beginning, ensure that you meet the following requirements:
 
 ![Image 5](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/home%20package%20.png)
 
-2. Choose `Buy Now` for the selected option.
+2. Select `Buy Now` for the selected option.
 3. Complete the purchase by providing your payment information.
-4. Once purchased, you will receive a confirmation email.
+  - **Note:** Once purchased, you will receive a confirmation email.
+  - **Note:** You will be redirected to your Microsoft account dashboard.
 
 </details>
 <details>
@@ -86,28 +87,32 @@ Before beginning, ensure that you meet the following requirements:
 
 2. Choose `Buy Now` for the selected option.
 3. Complete the purchase by providing your payment information.
-4. Once purchased, you will receive a confirmation email.    
+  - **Note:** Once purchased, you will receive a confirmation email.
+  - **Note:** You will be redirected to your Microsoft account dashboard.
+    
 
 </details>
 
 ---
 
 ## 5. Download Office Installation Files
-1. After completing your purchase, you will be redirected to your Microsoft account dashboard.
-2. On the homepage, locate and click the `Install apps` (A) button.
+ 
+1. On the homepage, find and click the `Install apps` (A) button.
 
 ![Image 7 ](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/install%20apps.png)
 
-3. Select the necessary version from the drop down.
+2. Select the necessary version from the drop down.
 
 ![Image 8](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/choose%20version.png)
 
-4. Click `Install` (A).
+3. Click `Install` (A).
 
 ![Image 9](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/wizard%20next.png)
 
-5. The installation file will start downloading automatically.
-6. Wait for the download to finish.
+ - **Note:** The setup file will start downloading automatically.
+ 
+4. Wait for the download to finish.
+
    - **Note:** The file will be saved in your **Downloads** folder.
 
 ![Image 10](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Downloads%20setup.png)
