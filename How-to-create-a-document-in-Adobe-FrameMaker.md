@@ -50,6 +50,6 @@ In this guide, you'll discover how to create a document in Adobe FrameMaker. The
 ![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/S%201c.png)
 
 ## Part 4: Conclusion
-Creating a document in Adobe FrameMaker involves a structured process of setting up templates, formatting text, and organizing content efficiently. By following the steps outlined, users can create professional, well-formatted documents that leverage the powerful features of FrameMaker to streamline documentation projects.
+This guide provides steps to create a new document in Adobe FrameMaker.
 
 
