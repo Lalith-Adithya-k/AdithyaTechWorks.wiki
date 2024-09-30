@@ -172,5 +172,5 @@ Before beginning, ensure that you meet the following requirements:
 You have successfully purchased and installed Microsoft Office. For additional help, visit the official [Microsoft Office Support](https://support.microsoft.com/office) page.
 
 
----
+
 
