@@ -60,7 +60,7 @@ Before beginning, ensure that you meet the following requirements:
 <details>
 <summary><strong>Microsoft 365 for home</strong></summary>
 
-1. Navigate to [Microsoft 365 Plans](https://www.microsoft.com/en-in/microsoft-365/buy/compare-all-microsoft-365-products?icid=MSCOM_QL_M365&culture=en-in&country=in) to view and select the necessary package.
+1. Go to [Microsoft 365 Plans](https://www.microsoft.com/en-in/microsoft-365/buy/compare-all-microsoft-365-products?icid=MSCOM_QL_M365&culture=en-in&country=in) to view and select the necessary package.
    
    - **Microsoft 365 Family**: $99.99/year (for up to 6 people).
    - **Microsoft 365 Personal**: $69.99/year (for one person).
@@ -76,7 +76,7 @@ Before beginning, ensure that you meet the following requirements:
 <details>
 <summary><strong>Microsoft 365 Business Plans</strong></summary>
 
-1. Navigate to [Microsoft 365 Business Plans](https://www.microsoft.com/en-in/microsoft-365/business/compare-all-microsoft-365-business-products?icid=MSCOM_QL_M365&culture=en-in&country=in) to view and select the necessary package.
+1. Go to [Microsoft 365 Business Plans](https://www.microsoft.com/en-in/microsoft-365/business/compare-all-microsoft-365-business-products?icid=MSCOM_QL_M365&culture=en-in&country=in) to view and select the necessary package.
 
    - **Microsoft 365 Business Basic**: $6.00 per user/month.
    - **Microsoft 365 Business Standard**: $12.50 per user/month.
@@ -120,7 +120,7 @@ Before beginning, ensure that you meet the following requirements:
 ---
 
 ## 6. Run Setup
-1. Navigate to your **Downloads** folder and locate the `Setup.exe` (A).
+1. Go to your **Downloads** folder and find the `Setup.exe` (A).
 
 ![Image 11](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/setup%20icon.png)
 
@@ -128,18 +128,18 @@ Before beginning, ensure that you meet the following requirements:
 
 ![Image 12](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/Yes.png)
 
-3. The installation will begin automatically and may take a few minutes.
+3. Stay online while the download finishes.
 
 ![Image 12](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/wait.png)
 
-4. Once the process is complete, click `Close` (A).
+4. Once the process is complete, Select `Close` (A).
 
 ![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/installation.png)
 
 ---
 ## 7. Activate Microsoft Office
 1. After installation, open any Microsoft Office application (e.g., Word, Excel, PowerPoint).
-2. You will be prompted to sign in with your Microsoft account.
+2. Sign in with your Microsoft account.
 
 ![Image 14](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/activate.png)
 
@@ -151,7 +151,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ![Image 15](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/file%20verification.png)
 
-3. Click `Account` (A).
+3. Select `Account` (A).
 
 ![Image 16](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/account%20verification.png)
 
