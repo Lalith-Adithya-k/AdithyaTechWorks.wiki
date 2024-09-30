@@ -3,29 +3,27 @@
 This guide will walk you through the process of purchasing, downloading, and installing Microsoft Office or Microsoft 365 on your computer.
 
 ## Table of Contents
-1. [Introduction](#introduction)
-2. [System Requirements](#system-requirements)
-3. [Signing into Your Microsoft Account](#signing-into-your-microsoft-account)
-4. [Purchasing Microsoft Office or Microsoft 365](#purchasing-microsoft-office-or-microsoft-365)
-5. [Downloading Office Installation Files](#downloading-office-installation-files)
-6. [Select Your Operating System](#select-your-operating-system)
-7. [Completing the Installation](#completing-the-installation)
-8. [Activating Microsoft Office](#activating-microsoft-office)
-9. [Verifying Installation](#verifying-installation)
-10. [Troubleshooting Common Issues](#troubleshooting-common-issues)
-11. [Conclusion](#conclusion)
-12. [Revision History](#revision-history)
-13. [Glossary](#glossary)
+
+- [1. Introduction](#1-introduction)
+- [2. System Requirements](#2-system-requirements)
+- [3. Sign in into your Microsoft Account](#3-sign-in-into-your-microsoft-account)
+- [4. Purchase Microsoft Office or Microsoft 365](#4-purchase-microsoft-office-or-microsoft-365)
+- [5. Download Office Installation Files](#5-download-office-installation-files)
+- [6. Run Setup](#6-run-setup)
+- [7. Activate Microsoft Office](#7-activate-microsoft-office)
+- [8. Verify Installation](#8-verify-installation)
+- [9. Troubleshoot Common Issues](#9-troubleshoot-common-issues)
+- [10. Conclusion](#10-conclusion)
 
 ---
 
-## Introduction
+## 1. Introduction
   
 Installing Microsoft Office is essential for anyone looking to enhance productivity and create professional documents, spreadsheets, and presentations. This guide will cover everything you need to know, from purchasing the right version to installing and activating the software on your computer. Whether you’re a first-time user or upgrading to a new version, this document will provide you with clear steps and helpful tips to ensure a smooth installation process.
 
 ---
 
-## System Requirements
+## 2. System Requirements
 Before beginning, ensure that you meet the following requirements:
 - A compatible operating system (Windows 10, Windows 11).
 - A reliable internet connection.
@@ -34,7 +32,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ---
 
-## Signing into Your Microsoft Account
+## 3. Sign in into your Microsoft Account
 1. Open your web browser and go to [https://www.office.com](https://www.office.com).
 2. Click `Sign in` (A) in the Microsoft home page.
 
@@ -56,7 +54,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ---
 
-## Purchasing Microsoft Office or Microsoft 365
+## 4. Purchase Microsoft Office or Microsoft 365
 
 ### Select the appropriate Office product or subscription plan:
 <details>
@@ -94,7 +92,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ---
 
-## Downloading Office Installation Files
+## 5. Download Office Installation Files
 1. After completing your purchase, you will be redirected to your Microsoft account dashboard.
 2. On the homepage, locate and click the `Install apps` (A) button.
 
@@ -116,7 +114,7 @@ Before beginning, ensure that you meet the following requirements:
 
 ---
 
-## Install Setup
+## 6. Run Setup
 1. Navigate to your **Downloads** folder and locate the `Setup.exe` (A).
 
 ![Image 11](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/setup%20icon.png)
@@ -134,7 +132,7 @@ Before beginning, ensure that you meet the following requirements:
 ![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/MS%20office%20illustrations/installation.png)
 
 ---
-## Activating Microsoft Office
+## 7. Activate Microsoft Office
 1. After installation, open any Microsoft Office application (e.g., Word, Excel, PowerPoint).
 2. You will be prompted to sign in with your Microsoft account.
 
@@ -142,7 +140,7 @@ Before beginning, ensure that you meet the following requirements:
 
 3. Use the same Microsoft account associated with your purchase.
 ---
-## Verifying Installation
+## 8. Verify Installation
 1. Open a Microsoft Office application (e.g., Word).
 2. Go to `File` (A).
 
@@ -159,25 +157,15 @@ Before beginning, ensure that you meet the following requirements:
 
 ---
 
-## Troubleshooting Common Issues
+## 9. Troubleshoot Common Issues
 - **Unable to download the installer**: Check your internet connection and ensure you are signed in to the correct Microsoft account.
 - **Installation file not opening**: Verify that your system settings allow installations from external sources, or temporarily disable your antivirus software.
 
 ---
 
-## Conclusion
+## 10. Conclusion
 You have successfully purchased and installed Microsoft Office. For additional help, visit the official [Microsoft Office Support](https://support.microsoft.com/office) page.
 
----
-
-## Revision History
-- **Version**: 1.4
-- **Date**: [Insert Date]
-- **Author**: [Your Name]
 
 ---
 
-## Glossary
-- **Microsoft Account**: An account used to access Microsoft services, including Office and Microsoft 365.
-- **Installer**: A file used to install the Microsoft Office suite on your computer.
-- **Product Key**: A unique code used to activate Microsoft Office after installation.
