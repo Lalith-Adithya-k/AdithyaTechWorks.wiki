@@ -207,7 +207,7 @@ Microsoft Outlook is an email client and personal information manager. It includ
 
 ![Image 23](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/cache%201.png)
 
-3. Go to `AppData > Local > Microsoft > Outlook > RoamCache folder.
+3. Go to `AppData > Local > Microsoft > Outlook > RoamCache' folder.
 
 ![Image 24](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20154120.png)
 
