@@ -29,18 +29,31 @@ Microsoft Outlook is an email client and personal information manager. It includ
 ### 2.1 Outlook Not Responding
 **Description:** Outlook may freeze or become unresponsive. This issue usually occurs due to memory overload, conflicting applications, or corrupted files.
 
+![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/1.png)
+
 **Troubleshooting Steps:**
 1. Type `Task Manager` in windows search.
+
+![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/2.png)
+
 2. Double click to open `Task Manager`.
 3. Find `Outlook` (A) in the list of applications and select `End Task` (B) to close the program.
+
+![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/3.png)
+
 4. Restart Outlook to see if the problem persists.
 
 ### 2.2 Login Issues
 **Description:** Users may be unable to log in due to incorrect credentials or server connection issues.
 
+![Image 4](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/5.png)
+
 **Troubleshooting Steps:**
 1. Confirm the username and password are correct.
 2. If you forget the password, select `Forget Password` (A) to set a new one.
+
+![Image 5](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/6.png)
+
 3. Verify that the email server is reachable:
    - Open a browser and try accessing the email server’s web portal.
 4. If issues persist, contact the system administrator to reset the login.
@@ -48,10 +61,16 @@ Microsoft Outlook is an email client and personal information manager. It includ
 ### 2.3 Email Not Sending or Receiving
 **Description:** Emails may fail to send or receive due to server connection issues, incorrect settings, or full mailbox storage.
 
+![Image 6](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/7.png)
+
+
 **Troubleshooting Steps:**
 1. Verify that the internet connection is stable.
 2. Ensure the mailbox has not exceeded the storage limit:
    - Go to `File` > `Info` (A) > `Mailbox Cleanup` (B).
+
+![Image 7](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/8.png)
+
 3. Try sending a test email and confirm it is received.
 
 ### 2.4 PST/OST File Issues
@@ -60,13 +79,22 @@ Microsoft Outlook is an email client and personal information manager. It includ
 **Troubleshooting Steps:**
 1. Close Outlook.
 2. Find the location (A) of `ScanPST.exe` (B).
+
+![Image 8](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/20.png)
+
 3. Double click `ScanPST.exe`.
 3. Enter the name of the corrupted PST or OST file to scan.
+
+![Image 9](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/21.png)
+
 4. Click `Start` (A) to begin the repair process.
+
+![Image 10](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/22.png)
+
 5. Once completed, open Outlook and check if the issue is resolved.
 
 ### 2.5 Attachment Problems
-**Description:** Attachments may not open or upload due to file size limitations or compatibility issues.
+**Description:** Attachments may not open or upload due to file size limitations or compatibility issues.![Image 11](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/9.png)
 
 **Troubleshooting Steps:**
 1. Ensure the attachment size is within the allowable limit.
@@ -74,6 +102,9 @@ Microsoft Outlook is an email client and personal information manager. It includ
 2. If the file is too large, compress it to make it less than **20 MB**.
    - Right-click on the file.
    - Select `Compress to` (A) > Desired compression tool (B).
+
+![Image 12](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/10.png)
+
 3. Confirm the file format is supported by the recipient’s email client.
 
 ## 3. Basic Troubleshooting Steps
@@ -99,49 +130,97 @@ Microsoft Outlook is an email client and personal information manager. It includ
 **Description:** Safe Mode starts Outlook without add-ins, which can help identify if an add-in is causing the issue.
 
 **Steps:**
-1. Press `Windows + R` to open the **Run** dialog box.
+1. Press **Windows + R** to open the `Run` dialog box.
 2. Type `outlook.exe /safe` and press **Enter**.
+
+![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/11.png)
+
 3. Outlook will open in Safe Mode. Test if the issue is resolved.
+4. Go to `File` > `Options` > `Add-ins` (A) > `Go` (B)
+
+![Image 14](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/outlook%20addon%201.png)
+
+5. Remove one add-in.
+ 
+![Image 15](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/safe%203.png)
+
+6. Restart Outlook to find which add-in causes the problem.
+
 
 ### 3.4 Check for Updates
 **Description:** Outdated versions of Outlook may cause performance or compatibility problems.
 
 **Steps:**
 1. Open Outlook and go to `File` > `Office Account` (A).
+
+![Image 16](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/12.png)
+
 2. Select `Update Options` (A) and click `Update Now` (B).
+
+![Image 16](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/13.png)
+
 3. Wait for the update process to complete.
 4. Restart Outlook after updating.
 
 ### 3.5 Quick Repair
 **Description:** Quick repair fixes most of the issues without the need for an internet connection.
 
-1. Select Windows icon in the task bar.
-2. Search **Control Panel** and double-click to open.
+1. Select Windows icon (A) in the task bar.
+
+![Image 17](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/14.png)
+
+2. Search **Control Panel**.
+3. Double click to open the `Control Panel` (A).
+
+![Image 18](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/15.png)
+
 3. Go to `Control Panel` > `Programs` > `Programs and Features`
-4. Select `Microsoft Office` (A). `Change` (B).
+
+![Image 19](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/16.png)
+
+4. Select `Microsoft Office` (A) and click `Change` (B).
+
+![Image 20](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/17.png)
+
+
 5. Select `Quick Repair` and click `Repair` (A).
+
+![Image 21](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/18.png)
+
 6. Select 'Close' when the repair is complete.
+
+![Image 22](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/19.png)
+
 
 ## 4. Performance Troubleshooting
 
 ### 4.1 Clear Cache 
 **Description:** Clearing the cache in Outlook refreshes stored data, resolving synchronization issues and improving performance.
 
-1. **Press** the `Windows + R` keys to open the **Run** dialog box.
-2. **Type** `appdata` in the **Run** box and **press** **Enter**.
-3. **Go to** **AppData > Local > Microsoft > Outlook > RoamCache** folder.
-4. **Press** `Ctrl + A` to select all files in the folder.
-5. **Right-click** on the selected files and **select** **Delete**.
+1. Press the `Windows + R` keys to open the **Run** dialog box.
+2. Type `appdata` in the **Run** box and **press** **Enter**.
+
+![Image 23](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/cache%201.png)
+
+3. Go to `AppData` > `Local` > `Microsoft` > `Outlook` > `RoamCache` folder.
+
+![Image 24](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20154120.png)
+
+
+4. Press **Ctrl + A** to select all files in the folder.
+5. Press **Delete** to delete all the cache files.
 
 ### 4.2 Clear Temporary Files
 
 **Description:** Clearing temporary files frees up disk space and enhances system performance by removing unnecessary data accumulated over time.
 
-1. **Press** the `Windows + R` keys to open the **Run** dialog box.
-2. **Type** `temp` in the **Run** box and **press** **Enter**.
-3. **Select** all files in the **Temp** folder by **pressing** `Ctrl + A`.
-4. **Right-click** on the selected files and **select** **Delete**.
-5. If prompted, **confirm** the deletion by **clicking** **Yes**.
+1. Press the `Windows + R` keys to open the Run dialog box.
+2. Type `temp` in the **Run** box and press **Enter**.
+
+![Image 25](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20161113.png)
+
+3. Press **Ctrl + A** to select all files.
+4. Press **Delete** to delete all the temp files.
 
 ## 5. Escalation Guidelines
 1. If the issue remains unresolved after performing basic troubleshooting, escalate the case to Level 2 support.
