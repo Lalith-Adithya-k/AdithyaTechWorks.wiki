@@ -1,5 +1,7 @@
 # Level 1 Support Knowledge Manual for MS Outlook
 
+This guide provides step-by-step instructions for resolving common Level 1 support issues in MS Outlook, helping users troubleshoot and resolve basic problems efficiently.
+
 ## Table of Contents
 1. [Introduction to MS Outlook](#1-introduction-to-ms-outlook)
 2. [Common Level 1 Support Issues](#2-common-level-1-support-issues)
@@ -32,11 +34,14 @@ Microsoft Outlook is an email client and personal information manager. It includ
 ![Image 1](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/1.png)
 
 **Troubleshooting Steps:**
-1. Type `Task Manager` in windows search.
+1. Select Windows icon (A) in the task bar.
 
-![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/2.png)
+![Image 17](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/14.png)
 
-2. Double click to open `Task Manager`.
+2. Search `Task Manager` and click open (A).
+
+![Image 2](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20163224.png)
+
 3. Find `Outlook` (A) in the list of applications and select `End Task` (B) to close the program.
 
 ![Image 3](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/3.png)
@@ -67,7 +72,7 @@ Microsoft Outlook is an email client and personal information manager. It includ
 **Troubleshooting Steps:**
 1. Verify that the internet connection is stable.
 2. Ensure the mailbox has not exceeded the storage limit:
-   - Go to `File` > `Info` (A) > `Mailbox Cleanup` (B).
+   - Go to `File` > `Info` (A) > `Mailbox Settings` (B).
 
 ![Image 7](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/8.png)
 
@@ -82,22 +87,22 @@ Microsoft Outlook is an email client and personal information manager. It includ
 
 ![Image 8](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/20.png)
 
-3. Double click `ScanPST.exe`.
-3. Enter the name of the corrupted PST or OST file to scan.
+3. Double click `ScanPST.exe` to open.
+4. Enter the name of the corrupted PST or OST file to scan.
 
 ![Image 9](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/21.png)
 
-4. Click `Start` (A) to begin the repair process.
+5. Click `Start` (A) to begin the repair process.
 
 ![Image 10](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/22.png)
 
-5. Once completed, open Outlook and check if the issue is resolved.
+6. Once completed, open Outlook and check if the issue is resolved.
 
 ### 2.5 Attachment Problems
 **Description:** Attachments may not open or upload due to file size limitations or compatibility issues.![Image 11](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/9.png)
 
 **Troubleshooting Steps:**
-1. Ensure the attachment size is within the allowable limit.
+1. Make sure that the attachment size is within the allowable limit.
    - **Note:** Allowable limit of attachment size is **20 MB**.
 2. If the file is too large, compress it to make it less than **20 MB**.
    - Right-click on the file.
@@ -121,7 +126,7 @@ Microsoft Outlook is an email client and personal information manager. It includ
 **Description:** Email delivery often fails due to network connectivity issues.
 
 **Steps:**
-1. Ensure the computer is connected to the internet.
+1. Make sure that the computer is connected to the internet.
    - Check the Wi-Fi or Ethernet connection status in the task bar.
 2. Open a web browser to verify that websites load correctly.
 3. If the connection is unstable, reset the modem/router.
@@ -133,7 +138,7 @@ Microsoft Outlook is an email client and personal information manager. It includ
 1. Press **Windows + R** to open the `Run` dialog box.
 2. Type `outlook.exe /safe` and press **Enter**.
 
-![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/11.png)
+![Image 13](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20164037.png)
 
 3. Outlook will open in Safe Mode. Test if the issue is resolved.
 4. Go to `File` > `Options` > `Add-ins` (A) > `Go` (B)
@@ -174,20 +179,20 @@ Microsoft Outlook is an email client and personal information manager. It includ
 
 ![Image 18](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/15.png)
 
-3. Go to `Control Panel` > `Programs` > `Programs and Features`
+4. Go to `Control Panel > Programs > Programs and Features`
 
 ![Image 19](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/16.png)
 
-4. Select `Microsoft Office` (A) and click `Change` (B).
+5. Select `Microsoft Office` (A) and click `Change` (B).
 
 ![Image 20](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/17.png)
 
 
-5. Select `Quick Repair` and click `Repair` (A).
+6. Select `Quick Repair` and click `Repair` (A).
 
 ![Image 21](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/18.png)
 
-6. Select 'Close' when the repair is complete.
+7. Select 'Close' when the repair is complete.
 
 ![Image 22](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Outlook%20doc%20final/19.png)
 
@@ -197,12 +202,12 @@ Microsoft Outlook is an email client and personal information manager. It includ
 ### 4.1 Clear Cache 
 **Description:** Clearing the cache in Outlook refreshes stored data, resolving synchronization issues and improving performance.
 
-1. Press the `Windows + R` keys to open the **Run** dialog box.
-2. Type `appdata` in the **Run** box and **press** **Enter**.
+1. Press the **Windows + R** keys to open the `Run` dialog box.
+2. Type `appdata` in the `Run box` and press **Enter**.
 
 ![Image 23](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/cache%201.png)
 
-3. Go to `AppData` > `Local` > `Microsoft` > `Outlook` > `RoamCache` folder.
+3. Go to `AppData > Local > Microsoft > Outlook > RoamCache folder.
 
 ![Image 24](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20154120.png)
 
@@ -214,8 +219,8 @@ Microsoft Outlook is an email client and personal information manager. It includ
 
 **Description:** Clearing temporary files frees up disk space and enhances system performance by removing unnecessary data accumulated over time.
 
-1. Press the `Windows + R` keys to open the Run dialog box.
-2. Type `temp` in the **Run** box and press **Enter**.
+1. Press the **Windows + R** keys to open the Run dialog box.
+2. Type `temp` in the `Run` box and press **Enter**.
 
 ![Image 25](https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Screenshot%202024-09-30%20161113.png)
 
