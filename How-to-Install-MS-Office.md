@@ -27,7 +27,7 @@ Installing Microsoft Office is essential for anyone looking to enhance productiv
 
 ## System Requirements
 Before beginning, ensure that you meet the following requirements:
-- A compatible operating system (Windows 10, Windows 11, macOS).
+- A compatible operating system (Windows 10, Windows 11).
 - A reliable internet connection.
 - A Microsoft account (email and password).
 - A payment method to complete the purchase.
