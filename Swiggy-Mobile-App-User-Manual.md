@@ -63,9 +63,8 @@
       </ol>
     </td>
     <td width="50%">
-      <img src="./images/app-store-swiggy.png" alt="Swiggy app in App Store" width="100%">
+      <img src="https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Install.png" width="40%">
       <br>
-      <em>Figure 1: Swiggy app in App Store</em>
     </td>
   </tr>
 </table>
