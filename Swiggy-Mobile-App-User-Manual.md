@@ -88,9 +88,8 @@
       <strong>💡 Pro Tip:</strong> You can also sign up using Google or Facebook.
     </td>
     <td width="50%">
-      <img src="./images/create-account-screen.png" alt="Account creation screen" width="100%">
+      <img src="https://github.com/Lalith-Adithya-k/AdithyaTechWorks/blob/main/Login%20(2).png" height="120%" width="100%">
       <br>
-      <em>Figure 2: Account creation screen</em>
     </td>
   </tr>
 </table>
