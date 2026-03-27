@@ -34,7 +34,7 @@
 2. [Placing Your First Order](#2-placing-your-first-order)
 3. [Managing Your Order](#3-managing-your-order)
 4. [Handling Issues](#4-handling-issues)
-5. [Troubleshooting](#5-troubleshooting)
+
 
 ---
 
